@@ -1,3 +1,4 @@
+<img width="922" height="630" alt="image" src="https://github.com/user-attachments/assets/adde6ec3-6426-440d-b609-626116c985b3" />
 # Resume / Candidate Screening System
 
 ## Project Overview
